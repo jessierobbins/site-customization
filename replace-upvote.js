@@ -22,6 +22,11 @@
         );
         svg.append(path);
 
+        const title = document.createElementNS(svgNamespace, "title");
+        title.textContent = "Toasted";
+
+        svg.append(title);
+
         return svg;
     }
 
@@ -31,10 +36,6 @@
             if (currentIcon) {
                 currentIcon.replaceWith(createReplacementIcon());
             }
-
-            button.style.display = "inline-flex";
-            button.style.alignItems = "center";
-            button.style.gap = "0.35em";
         });
     }
 
