@@ -1,2 +1,2 @@
-# site-customization
-no-class CSS for site customization
+# Site Customization
+CSS customizations for my blog
